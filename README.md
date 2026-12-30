@@ -1,6 +1,4 @@
-# Hey, I'm Lucas Reis!
-
-<img align="right" src="https://media1.tenor.com/m/kurkWs72xQkAAAAd/peepo-brazil.gif" alt="Pepe waving the Brazilian flag" width="110" />
+# Hey, I'm Lucas Reis! <img align="middle" src="https://media1.tenor.com/m/kurkWs72xQkAAAAd/peepo-brazil.gif" alt="Pepe waving the Brazilian flag" width="40" />
 
 ### `$ whoami`
 
